@@ -6,6 +6,10 @@ formalization or a conclusion extrapolated from a numerical sweep.
 The independent reviews were within this project; external peer review has not
 been obtained.
 
+**28 November follow-up:** an [explicit ordinary construction](mixed-core-ordinary-center.md)
+now gives `d=0,c=q` for every `l>=3`. Thus every tree excluded by the alpha
+theorem below does have the corresponding ordinary graceful placement.
+
 ## Statement and scope
 
 Let `G(1,l)` have adjacent centers `c,d`, supports `A,B` adjacent to `c`, and

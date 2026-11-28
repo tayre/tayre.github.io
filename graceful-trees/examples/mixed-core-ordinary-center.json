@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "claim": "For every integer l>=3, G(1,l) admits a graceful labeling with d=0 and c=4l+11; complement gives c=0.",
+  "proof": "docs/mixed-core-ordinary-center.md; written interval proof, not finite extrapolation",
+  "novelty_claimed": false,
+  "lean_verified": false,
+  "universal_proof_machine_verified": false,
+  "solver_used": false,
+  "seed": null,
+  "parameters": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    100,
+    1000
+  ],
+  "checks": [
+    {
+      "parameter_l": 3,
+      "n": 24,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 3,
+      "n": 24,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 4,
+      "n": 28,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 4,
+      "n": 28,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 5,
+      "n": 32,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 5,
+      "n": 32,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 6,
+      "n": 36,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 6,
+      "n": 36,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 7,
+      "n": 40,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 7,
+      "n": 40,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 8,
+      "n": 44,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 8,
+      "n": 44,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 100,
+      "n": 412,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 100,
+      "n": 412,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 1000,
+      "n": 4012,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 1,
+      "central_edge_maximum": true,
+      "alpha": false
+    },
+    {
+      "parameter_l": 1000,
+      "n": 4012,
+      "tree_valid": true,
+      "graceful": true,
+      "zero_center": 0,
+      "central_edge_maximum": true,
+      "alpha": false
+    }
+  ],
+  "samples": [
+    {
+      "parameter_l": 3,
+      "input": {
+        "n": 24,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            16,
+            23
+          ]
+        ]
+      },
+      "labels": [
+        23,
+        0,
+        1,
+        22,
+        19,
+        4,
+        21,
+        8,
+        16,
+        2,
+        3,
+        18,
+        9,
+        10,
+        12,
+        13,
+        20,
+        5,
+        6,
+        7,
+        14,
+        15,
+        17,
+        11
+      ],
+      "verification": {
+        "parameter_l": 3,
+        "n": 24,
+        "tree_valid": true,
+        "graceful": true,
+        "zero_center": 1,
+        "central_edge_maximum": true,
+        "alpha": false,
+        "differences": [
+          23,
+          22,
+          21,
+          18,
+          19,
+          17,
+          4,
+          12,
+          2,
+          1,
+          16,
+          7,
+          8,
+          10,
+          11,
+          20,
+          15,
+          14,
+          13,
+          6,
+          5,
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "parameter_l": 5,
+      "input": {
+        "n": 32,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            20,
+            31
+          ]
+        ]
+      },
+      "labels": [
+        31,
+        0,
+        1,
+        30,
+        27,
+        4,
+        29,
+        8,
+        24,
+        2,
+        3,
+        26,
+        9,
+        10,
+        11,
+        12,
+        18,
+        19,
+        20,
+        21,
+        28,
+        5,
+        6,
+        7,
+        22,
+        23,
+        25,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "verification": {
+        "parameter_l": 5,
+        "n": 32,
+        "tree_valid": true,
+        "graceful": true,
+        "zero_center": 1,
+        "central_edge_maximum": true,
+        "alpha": false,
+        "differences": [
+          31,
+          30,
+          29,
+          26,
+          27,
+          25,
+          4,
+          20,
+          2,
+          1,
+          24,
+          7,
+          8,
+          9,
+          10,
+          16,
+          17,
+          18,
+          19,
+          28,
+          23,
+          22,
+          21,
+          6,
+          5,
+          3,
+          15,
+          14,
+          13,
+          12,
+          11
+        ]
+      }
+    }
+  ],
+  "python": "3.12.12",
+  "source_sha256": "b2370afd74c5fae5dcfc745b9f2b80f47c3069ce409c80950e29d7bab61ff49a",
+  "cooperative_budget_seconds": 10.0,
+  "elapsed_seconds": 0.009865332998742815
+}

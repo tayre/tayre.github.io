@@ -1,5 +1,30 @@
 # Mathematical findings
 
+## Ordinary center-zero construction — recorded 28 November 2026
+
+**Status:** explicit construction and written elementary proof, independently
+reviewed within this project; priority unestablished, no novelty claim.
+For the same family with branch leaf counts `(2,3;2l,2l+1)`, every integer
+`l>=3` admits a graceful labeling with `d=0` and `c=4l+11`, the maximum label.
+Complementing gives zero at `c` instead. The maximum edge is the central edge,
+so this does not settle the separate pendant-maximum question.
+
+The [formula, proof and reproducible checks](mixed-core-ordinary-center.md)
+partition the vertex labels and edge differences into explicit intervals.
+The standalone verifier checks 16 witnesses, including both complements and
+a 4,012-vertex example. Those finite checks validate the implementation; the
+written interval argument proves the all-parameter statement. No Lean
+verification or external peer review is claimed.
+
+This resolves the ordinary center-zero question left by yesterday's alpha
+obstruction: throughout the `l>=5` family, ordinary graceful labelings with
+`d=0` exist, while alpha labelings with that zero do not. In plain language,
+the numbering works when the two groups of vertex labels are allowed to
+interleave. Ordinary diameter-five gracefulness was already known; the bounded
+literature review has not settled priority for these specified center labels.
+This is not a counterexample to the Graceful Tree Conjecture or an increase
+in exhaustive coverage.
+
 ## Infinite prescribed-center alpha obstruction — recorded 27 November 2026
 
 **Status:** written elementary proof, independently reviewed within this project;
@@ -21,8 +46,9 @@ In plain language: one especially orderly way of labeling these trees always
 fails at the chosen center once the branches are large enough. This closes that
 construction route. It does **not** exclude ordinary graceful labelings, disprove
 the Graceful Tree Conjecture, or increase the exhaustive-search bound. Ordinary
-gracefulness of diameter-five trees is established; ordinary `d=0` remains a
-separate question beyond the saved positive instances.
+gracefulness of diameter-five trees is established. The
+[28 November construction](mixed-core-ordinary-center.md) now supplies ordinary
+`d=0` for every member of this family, resolving that separate question.
 
 ## Prescribed-center alpha obstruction — recorded 26 November 2026
 

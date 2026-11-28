@@ -140,11 +140,15 @@ paper authors. Incomplete proofs remain explicitly incomplete.
   this alpha placement for **every `l>=5`**, not just the finite example.
   Do not repeat the tail classification or hunt for later alpha seeds with
   seven consecutive leaves: no such seed can satisfy this prescribed zero.
-  Ordinary center-zero constructions remain a separate question. A useful next
-  target is whether every `G(1,l)`, `l>=5`, admits an **ordinary**, non-alpha
-  graceful labeling with `d=0`; first check root placement in existing
-  diameter-five constructions and the inaccessible older sources. The new
-  exclusion is a written proof, not Lean verified or claimed novel.
+  The [28 November ordinary construction](mixed-core-ordinary-center.md) also
+  resolves the separate `G(1,l)` center-zero question: for every `l>=3` it gives
+  `d=0,c=q`, and complementation gives `c=0`. Do not repeat that question or
+  misinterpret the alpha exclusion as ordinary infeasibility. Both arguments
+  are written proofs, not Lean verified or claimed novel.
+  A possible next question is whether the two centers can simultaneously
+  receive `0,q` in the analogous family with branch counts `(4,5;2l,2l+1)`
+  for every `l>=3`. First inspect prescribed-center consequences of existing
+  diameter-five constructions; a different formula does not establish novelty.
 - Test whether matching-first search improves verified successes on the same
   frozen inputs, seeds and total budgets. Examine naturally sampled trees and
   constructed controls separately, retaining unsuccessful and slower results.
