@@ -134,5 +134,8 @@ of Mishra–Panigrahi (2007) was unavailable, and this was a bounded literature
 review rather than an exhaustive novelty assessment. The useful conclusion is
 precise: a universal prescribed-center construction for this family must allow
 interleaved labels across the bipartition, or exclude this parameter from its
-alpha stage. The broader graceful center-zero question remains open in this
-investigation.
+alpha stage. At the time of this finite investigation, the ordinary center-zero
+family question remained unresolved. The
+[28 November construction](mixed-core-ordinary-center.md) now resolves it for
+every `G(1,l)` with `l>=3`; this does not settle the general diameter-five
+center-zero question.

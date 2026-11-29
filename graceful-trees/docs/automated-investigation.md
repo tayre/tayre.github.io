@@ -102,7 +102,9 @@ local state is a convenience; it can be reconstructed from the chat and publishe
 notes if lost.
 
 Save substantive, reproducible findings under `docs/` with small supporting
-evidence under `examples/`. Link each finding to its input and source revision.
+evidence under `examples/`. Add a concise dated entry or update to the public
+[research notes](research-notes.md) when a completed review materially changes
+the findings. Link each finding to its input and source revision.
 Useful findings include a checked resolution of a precise restricted question,
 a proved lemma with its literature status, a material priority correction,
 an integrity problem, or a repeatable performance improvement on fixed inputs.

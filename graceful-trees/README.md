@@ -7,6 +7,9 @@ runs. No LLM, personal API key, or paid compute service is required.
 
 **[Watch the public research dashboard →](https://tayre.github.io/graceful-trees/)**
 
+**[Read the research notes →](docs/research-notes.md)** — recent mathematical
+results, proof and evidence links, literature status, and the next question.
+
 The project page shows the nightly campaign's cumulative progress, run history,
 coverage by family and size, notable review items, and the latest evidence download.
 It explains the conjecture and the project's goals, including the limits of numerical

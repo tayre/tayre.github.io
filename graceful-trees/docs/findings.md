@@ -1,5 +1,8 @@
 # Mathematical findings
 
+See the [research notes](research-notes.md) for the recent investigation history,
+reproduction links, literature limits and next question.
+
 ## Ordinary center-zero construction — recorded 28 November 2026
 
 **Status:** explicit construction and written elementary proof, independently
