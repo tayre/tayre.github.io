@@ -1,8 +1,8 @@
 # Recurring deeper investigation
 
 The numerical campaign runs on GitHub Actions. A separate Codex scheduled review
-continues the investigation in the existing project chat at **12:00 noon,
-America/Toronto, daily**. This later review time allows for delayed GitHub runs;
+continues the investigation in the existing project chat **weekly, on Mondays
+at 12:00 noon, America/Toronto**. This review time allows for delayed GitHub runs;
 it is not a guarantee that a new run has finished.
 
 The Codex review needs the computer on, the desktop app running, and this checkout
