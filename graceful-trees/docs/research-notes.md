@@ -121,6 +121,22 @@ restricted proof certificates and benchmark pairs were therefore not independent
 re-audited in that review. No mathematical claim here relies on those inaccessible
 records: the family proofs and small supporting evidence are public separately.
 
+## Operational follow-up — 7 December
+
+The 29 November workflow's check annotation
+confirmed that it exceeded the 75-minute job limit after research, auditing,
+checkpoint preservation and full-evidence upload. Public metadata packaging was
+skipped. Later runs published successfully, including
+[the run reviewed on 7 December](https://github.com/tayre/tayre.github.io/actions/runs/47904364860).
+
+The [publication workflow](public-dashboard.md#unattended-publication) now saves
+compact audited metadata before the full archive, retains the checkpoint-first
+order, and reduces the full archive's compression level. Publication requires a
+successful audit and both artifacts, even after a late job failure. The research
+budget and job limit are unchanged. Hosted recovery under the revised workflow
+still needs confirmation; this is an operational repair, not a mathematical
+finding or a measured solver speedup.
+
 ## Next question
 
 A candidate follow-up is the family with branch leaf counts

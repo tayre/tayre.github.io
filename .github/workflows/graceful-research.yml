@@ -88,18 +88,7 @@ jobs:
           if-no-files-found: error
           retention-days: 14
           compression-level: 9
-      - name: Preserve reports and evidence, including failed runs
-        id: results
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
-        with:
-          name: graceful-results-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            graceful-trees/results/current/
-            graceful-trees/results/restore-status.json
-          if-no-files-found: warn
-          retention-days: 14
-          compression-level: 9
+      # Keep checkpoint durability first, then secure metadata before the bulk archive.
       - name: Package audited public metadata
         id: publication_bundle
         if: success() && steps.audit.outcome == 'success'
@@ -116,6 +105,19 @@ jobs:
           if-no-files-found: error
           retention-days: 14
           compression-level: 9
+      - name: Preserve reports and evidence, including failed runs
+        id: results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: graceful-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            graceful-trees/results/current/
+            graceful-trees/results/restore-status.json
+          if-no-files-found: warn
+          retention-days: 14
+          # Retain compression for repetitive JSON/SQLite without level-9 CPU cost.
+          compression-level: 1
       - name: Publish run summary with visual report download
         if: always()
         env:
@@ -125,7 +127,9 @@ jobs:
   dashboard:
     name: Publish public progress
     needs: research
-    if: needs.research.result == 'success' && needs.research.outputs.audit_outcome == 'success' && needs.research.outputs.campaign == 'nightly-v1' && github.ref == 'refs/heads/master'
+    # A late job timeout must not discard already uploaded, independently audited
+    # evidence. Both artifact IDs remain mandatory; never publish a failed audit.
+    if: always() && needs.research.outputs.audit_outcome == 'success' && needs.research.outputs.artifact_id != '' && needs.research.outputs.publication_artifact_id != '' && needs.research.outputs.campaign == 'nightly-v1' && github.ref == 'refs/heads/master'
     # Publishing must not invalidate an audited checkpoint if GitHub is unavailable.
     continue-on-error: true
     runs-on: ubuntu-24.04

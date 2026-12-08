@@ -43,7 +43,20 @@ progress** job, after the research job. It is limited to successful independent
 audits of the nightly campaign on `master`. Other manually selected campaigns
 retain their own artifacts without changing the dashboard's campaign.
 
-`scripts/publish_dashboard.py` downloads the workflow's results artifact, verifies
+After a successful audit, the workflow preserves the cumulative checkpoint, then
+packages and uploads the compact public metadata before uploading the full
+results archive. Full-archive compression uses level 1 to reduce compression CPU
+work; checkpoint compression, retention and the 60-minute research budget remain
+unchanged. The research job still has a 75-minute limit.
+
+The publication job can run after a late research-job failure or cancellation
+only when a successful audit and both uploaded artifact IDs are available. An
+absent or failed audit, missing artifact, wrong campaign or wrong branch prevents
+publication. A workflow-wide cancellation may still prevent dependent jobs from
+starting; these guards do not guarantee delivery after every cancellation.
+
+`scripts/publish_dashboard.py` downloads the compact metadata artifact when
+available (otherwise the full results artifact), verifies
 the selected files against saved SHA-256 checksums, checks the exact repository,
 revision, run, attempt, and branch provenance, and requires both a successful
 audit step and `audit.json` with `valid: true`. It exports an explicit subset of
