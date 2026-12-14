@@ -147,10 +147,12 @@ paper authors. Incomplete proofs remain explicitly incomplete.
   `d=0,c=q`, and complementation gives `c=0`. Do not repeat that question or
   misinterpret the alpha exclusion as ordinary infeasibility. Both arguments
   are written proofs, not Lean verified or claimed novel.
-  A possible next question is whether the two centers can simultaneously
-  receive `0,q` in the analogous family with branch counts `(4,5;2l,2l+1)`
-  for every `l>=3`. First inspect prescribed-center consequences of existing
-  diameter-five constructions; a different formula does not establish novelty.
+  The [14 December transfer consequence](mixed-core-ordinary-center-two.md)
+  resolves the analogous family with branch counts `(4,5;2l,2l+1)`:
+  both centers can receive `0,q` simultaneously for every `l>=2`, using three
+  standard leaf-pair transfers. Do not repeat that question or present the
+  established transfer method as new. The written proof and finite checks are
+  not Lean verification, a pendant-maximum result, or a priority claim.
 - Test whether matching-first search improves verified successes on the same
   frozen inputs, seeds and total budgets. Examine naturally sampled trees and
   constructed controls separately, retaining unsuccessful and slower results.

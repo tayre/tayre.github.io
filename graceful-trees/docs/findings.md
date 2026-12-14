@@ -3,6 +3,24 @@
 See the [research notes](research-notes.md) for the recent investigation history,
 reproduction links, literature limits and next question.
 
+## Four/five-branch center extremes — recorded 14 December 2026
+
+**Status:** proved consequence of the earlier construction and standard leaf-pair
+transfers; no novelty claim. For the tree with branch leaf counts
+`(4,5;2l,2l+1)`, every integer `l>=2` admits a graceful labeling whose two centers
+receive `0` and `q=4l+15`. Complementation exchanges those placements.
+
+The [written proof and reproducible evidence](mixed-core-ordinary-center-two.md)
+apply three established transfers to the recorded `G(1,l+1)` labeling. Separate
+interval partitions verify the resulting formula directly. Independent finite
+checks verify 14 final witnesses, including complements, and all 21 intermediate
+transfer stages; the largest control has 4,016 vertices. These checks validate
+the implementation, while the written argument proves the all-parameter claim.
+
+This closes the specified follow-up construction question. It does not establish
+novelty, a pendant maximum, arbitrary zero placement, or greater exhaustive
+coverage. No Lean formalization or external peer review is claimed.
+
 ## Ordinary center-zero construction — recorded 28 November 2026
 
 **Status:** explicit construction and written elementary proof, independently

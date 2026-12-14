@@ -137,13 +137,26 @@ budget and job limit are unchanged. Hosted recovery under the revised workflow
 still needs confirmation; this is an operational repair, not a mathematical
 finding or a measured solver speedup.
 
+## Follow-up resolved — 14 December
+
+For branch leaf counts `(4,5;2l,2l+1)`, the two centers can simultaneously
+receive `0` and `q=4l+15` for every integer `l>=2`, including the previously
+proposed range `l>=3`. The [proof and reproduction notes](mixed-core-ordinary-center-two.md)
+give three standard leaf-pair transfers from the earlier formula and a separate
+direct interval proof. Fourteen finite witnesses and all intermediate transfers
+were independently checked; those checks validate transcription rather than
+establishing the universal claim by extrapolation.
+
+This is a consequence of known methods and the existing construction, with no
+claim of novelty, Lean verification or external peer review. Its maximum edge
+is central, so the separate pendant-maximum question remains open here.
+
 ## Next question
 
-A candidate follow-up is the family with branch leaf counts
-`(4,5;2l,2l+1)`: can its two centers simultaneously receive `0` and
-`q=4l+15` for every `l>=3`? This is a proposed question, not a proved statement
-or a claim that the literature leaves it open. Check existing diameter-five
-constructions and transfer results before another experiment.
+Restore reliable checkpoint loading before interpreting further nightly work.
+The broader pendant-maximum question still needs structural evidence beyond
+these central-maximum constructions. Keep known-class controls separate from
+inputs for which the proposed placement remains unsettled.
 
 For future reviews, keep exact statements, proof status, verification scope
 and priority assessments separate. The [findings ledger](findings.md) records
