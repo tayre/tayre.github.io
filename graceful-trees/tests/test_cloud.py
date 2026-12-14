@@ -198,6 +198,7 @@ def test_example_configs_and_workflow_contracts():
     assert workflow["on"]["push"]["paths"] == [
         ".github/workflows/graceful-research.yml",
         "graceful-trees/configs/nightly.json",
+        "graceful-trees/scripts/restore_checkpoint.py",
     ]
     default_minutes = workflow["on"]["workflow_dispatch"]["inputs"]["budget_minutes"]["default"]
     assert (

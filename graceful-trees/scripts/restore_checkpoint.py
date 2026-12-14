@@ -366,6 +366,97 @@ def failure_status(exc, diagnostics):
     return result
 
 
+def failure_annotation(status):
+    """Expose bounded diagnostics in public Actions annotations, never raw errors.
+
+    Use a separate allowlist even though failure_status is already sanitized:
+    future diagnostic fields or exception messages must not become public here.
+    """
+    reasons = {
+        "archive_contents": "unexpected checkpoint archive contents",
+        "archive_size_limit": "checkpoint archive exceeds download bound",
+        "campaign_mismatch": "checkpoint schema or campaign mismatch",
+        "checksum_mismatch": "checkpoint checksum mismatch",
+        "database_size_limit": "checkpoint database exceeds restore bound",
+        "destination_exists": "refusing to overwrite an existing checkpoint",
+        "download_time_limit": "checkpoint download timed out",
+        "duplicate_entries": "duplicate checkpoint archive entries",
+        "incomplete_download": "checkpoint download length mismatch",
+        "insufficient_disk_space": "insufficient disk space for checkpoint and reserve",
+        "invalid_manifest": "invalid checkpoint identity or digest",
+        "ledger_campaign_mismatch": "ledger campaign mismatch",
+        "manifest_size_limit": "oversized checkpoint manifest",
+        "response_size_limit": "response exceeds bounded memory limit",
+        "sqlite_integrity": "checkpoint SQLite integrity check failed",
+        "restore_failed": "checkpoint restoration failed; prior progress was not reset",
+    }
+    code = status.get("error_code")
+    if code not in reasons:
+        code = "restore_failed"
+    public = {"error_code": code, "reason": reasons[code]}
+    if status.get("stage") in {"lookup", "download", "unpack", "verify_database", "publish"}:
+        public["stage"] = status["stage"]
+    if status.get("error_type") in {
+        "RestoreError",
+        "HTTPError",
+        "URLError",
+        "TimeoutError",
+        "OSError",
+        "FileNotFoundError",
+        "FileExistsError",
+        "PermissionError",
+        "RuntimeError",
+        "ValueError",
+        "KeyError",
+        "JSONDecodeError",
+        "BadZipFile",
+        "DatabaseError",
+        "OperationalError",
+    }:
+        public["error_type"] = status["error_type"]
+
+    def numbers(source, keys):
+        return {
+            key: source[key]
+            for key in keys
+            if type(source.get(key)) is int and 0 <= source[key] < 2**63
+        }
+
+    public.update(
+        numbers(
+            status,
+            (
+                "workflow_run",
+                "artifact_id",
+                "archive_bytes",
+                "database_bytes",
+                "http_status",
+                "errno",
+            ),
+        )
+    )
+    for group, keys in (
+        ("limits", ("archive_bytes", "database_bytes", "disk_reserve_bytes")),
+        (
+            "details",
+            (
+                "archive_bytes",
+                "database_bytes",
+                "limit_bytes",
+                "available_bytes",
+                "needed_bytes",
+                "reserve_bytes",
+            ),
+        ),
+    ):
+        source = status.get(group)
+        if isinstance(source, dict):
+            public[group] = numbers(source, keys)
+    message = json.dumps(public, separators=(",", ":"), sort_keys=True)
+    message = message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    return "::error title=Checkpoint restoration failed::" + message
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--campaign", required=True)
@@ -390,6 +481,8 @@ def main(argv=None):
     status.parent.mkdir(parents=True, exist_ok=True)
     status.write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
+    if exit_code and os.environ.get("GITHUB_ACTIONS") == "true":
+        print(failure_annotation(result))
     return exit_code
 
 

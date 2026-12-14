@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/graceful-research.yml'
       - 'graceful-trees/configs/nightly.json'
+      - 'graceful-trees/scripts/restore_checkpoint.py'
   schedule:
     - cron: '23 6 * * *'
   workflow_dispatch:
