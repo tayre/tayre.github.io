@@ -1,4 +1,4 @@
-# Central extremes for the four/five-branch family
+# Central extremes for the (4,5;2l,2l+1) family
 
 Recorded 14 December 2026. **Status: a proved consequence of the existing
 construction and standard leaf-pair transfers; no novelty claim.** This is a

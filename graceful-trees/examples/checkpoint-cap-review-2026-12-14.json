@@ -36,7 +36,61 @@
   "local_tests_passed": 79,
   "boundary_fixtures": "Scaled small valid SQLite archives; no new multi-gigabyte fixture",
   "full_checkpoint_independently_audited": false,
-  "hosted_recovery_verified": false,
+  "hosted_recovery_verified": true,
   "compute_budget_changed": false,
-  "solver_defaults_changed": false
+  "solver_defaults_changed": false,
+  "recovery_run_id": 49391167413,
+  "recovery_url": "https://github.com/tayre/tayre.github.io/actions/runs/49391167413",
+  "repair_commit": "be81718b2e09c4f9731882279b934eaabeb22392",
+  "recovery_job_conclusions": {
+    "research": "success",
+    "Publish public progress": "success",
+    "Review notable findings": "success"
+  },
+  "recovery_feed_sha256": "33b48276ff39e319f3e0b41cad9b353b85f5d9498e5c6cfad23b2aa8c6f1ce2c",
+  "recovery_feed_validateFeed_passed": true,
+  "recovery_metadata_checks": {
+    "repair_run_identity": true,
+    "repair_commit": true,
+    "cloud_audit_reported_passed": true,
+    "history_prefix_preserved": true,
+    "one_new_completed_row": true,
+    "no_unrestricted_infeasibility": true,
+    "no_errors": true,
+    "same_coverage": true,
+    "same_findings": true,
+    "latest_history_cumulative_match": true
+  },
+  "recovery_cumulative": {
+    "attempts": 694944,
+    "catalogued_trees": 686381,
+    "errors": 0,
+    "restricted_attempts": 7227,
+    "restricted_solver_infeasible": 363,
+    "runs": 39,
+    "solver_infeasible": 0,
+    "timeout_attempts": 4684,
+    "trees": 686381,
+    "unknown": 3446,
+    "unrestricted_attempts": 687717,
+    "verified_graceful": 682935
+  },
+  "recovery_reported_cloud_audit": {
+    "certificates_checked": 621,
+    "cumulative_labelings_checked": 689763,
+    "infeasibility_proofs_checked": 48,
+    "passed": true
+  },
+  "full_artifact_url": "https://github.com/tayre/tayre.github.io/actions/runs/49391167413/artifacts/16810791470",
+  "recovery_compute_seconds": 120,
+  "nightly_compute_seconds": 3600,
+  "research_job_limit_minutes": 75,
+  "code_ci_run_id": 49391167700,
+  "code_ci_jobs": {
+    "test": "success",
+    "Lean proofs and axiom audit": "success"
+  },
+  "new_mixed_core_proof_lean_verified": false,
+  "late_timeout_recovery_tested": false,
+  "recovery_jobs_snapshot_sha256": "cd44d11c42cea51dd860d1576330e9d3031beb7303acfa0eebafaef418d33cc7"
 }

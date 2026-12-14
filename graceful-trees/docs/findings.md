@@ -3,7 +3,7 @@
 See the [research notes](research-notes.md) for the recent investigation history,
 reproduction links, literature limits and next question.
 
-## Four/five-branch center extremes — recorded 14 December 2026
+## Second mixed-core center construction — recorded 14 December 2026
 
 **Status:** proved consequence of the earlier construction and standard leaf-pair
 transfers; no novelty claim. For the tree with branch leaf counts

@@ -155,12 +155,14 @@ is central, so the separate pendant-maximum question remains open here.
 
 The [14 December checkpoint diagnosis](validation.md#checkpoint-database-cap--14-december-2026)
 found the retained database just beyond the loader's 4 GiB bound. The bound is
-now 8 GiB, with integrity and disk-space checks retained; hosted recovery still
-needs confirmation. The publication-order repair succeeded on 8 December, but
-subsequent runs stopped earlier, during restoration. The public feed remains
-the audited 8 December snapshot; its full artifact was not independently re-audited.
+now 8 GiB, with integrity and disk-space checks retained. The short recovery run
+passed restoration, research, audit, uploads and publication on 14 December.
+The validated public feed preserves the complete prior history. This confirms
+operational recovery; its reported cloud audit was not independently repeated
+against the full artifact locally. The nightly budget remains 60 minutes.
 
-Confirm reliable checkpoint loading before interpreting further nightly work.
+Check the next full nightly run and plan bounded archival storage before the
+cumulative ledger reaches its next storage limit.
 The broader pendant-maximum question still needs structural evidence beyond
 these central-maximum constructions. Keep known-class controls separate from
 inputs for which the proposed placement remains unsettled.

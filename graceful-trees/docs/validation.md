@@ -20,10 +20,23 @@ The **79 focused tests** pass, including small-fixture checks just below, at and
 above the database bound and at the two-copy disk-space boundary. These scaled
 fixtures exercise the acceptance logic without allocating a multi-gigabyte
 test database. The [diagnostic evidence](../examples/checkpoint-cap-review-2026-12-14.json)
-records the observed bytes and public source. Hosted recovery under the increased
-bound remains to be confirmed. This is an operational repair, not a mathematical
-finding or a speedup benchmark. Larger bounds do not replace eventual archiving
-or storage migration.
+records the observed bytes and public source.
+
+The [short recovery run](https://github.com/tayre/tayre.github.io/actions/runs/49391167413)
+on repair `be81718` subsequently passed restoration, research, the independent
+hosted audit, all uploads and dashboard publication. Its 120-second compute
+allowance is the existing push-check allowance, not a changed nightly budget.
+The new feed passed `validateFeed` and ten metadata checks, preserving all 38
+prior history rows and adding one completed run. It reports 686,381 trees,
+682,935 verified graceful and 3,446 unknown, with no unrestricted infeasibility
+or errors. The full test workflow, including the existing Lean axiom audit,
+also passed; this does not formalize the new mixed-core written proof.
+
+These checks establish operational recovery and public metadata consistency.
+The full checkpoint and evidence archives were not independently downloaded or
+re-audited locally. No late-timeout recovery test was performed. This is not a
+mathematical finding or a speedup benchmark. Larger bounds do not replace
+eventual archiving or storage migration.
 
 ## Checkpoint restoration repair — 20 November 2026
 
