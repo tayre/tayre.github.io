@@ -1,5 +1,30 @@
 # Initial validation record
 
+## Checkpoint database cap — 14 December 2026
+
+The [diagnostic run](https://github.com/tayre/tayre.github.io/actions/runs/49390080532)
+identified `database_size_limit` while unpacking the retained 8 December
+checkpoint: its database is **4,336,599,040 bytes**, exceeding the old 4 GiB
+limit of 4,294,967,296 bytes by 41,631,744 bytes (0.97%). The compressed archive
+is 602,369,087 bytes, below its unchanged 1 GiB bound. This observed rejection
+occurs before decompression, checksum verification and the disk-space check;
+it does not establish corruption or certify the checkpoint contents.
+
+Only the database bound increases, to **8 GiB**. Streaming, the archive bound,
+the requirement for two database copies plus a 256 MiB disk reserve, checksum,
+campaign and SQLite checks all remain in place. Failed restores still stop
+without resetting progress. The research budget remains 60 minutes and the job
+limit 75 minutes; solver settings and the schedule are unchanged.
+
+The **79 focused tests** pass, including small-fixture checks just below, at and
+above the database bound and at the two-copy disk-space boundary. These scaled
+fixtures exercise the acceptance logic without allocating a multi-gigabyte
+test database. The [diagnostic evidence](../examples/checkpoint-cap-review-2026-12-14.json)
+records the observed bytes and public source. Hosted recovery under the increased
+bound remains to be confirmed. This is an operational repair, not a mathematical
+finding or a speedup benchmark. Larger bounds do not replace eventual archiving
+or storage migration.
+
 ## Checkpoint restoration repair — 20 November 2026
 
 The [18 November run](https://github.com/tayre/tayre.github.io/actions/runs/44339709000/job/134925995184)
@@ -9,9 +34,9 @@ GitHub browser session. The following scheduled run also failed at restoration;
 its complete log was not inspected. The latest published evidence therefore
 remained the successful 17 November run.
 
-Restoration now streams the archive and database, checks their bounded sizes and
-available disk space, and retains checksum, campaign and SQLite integrity checks.
-It accepts databases up to 4 GiB and archives up to 1 GiB without loading them
+That repair introduced streaming of the archive and database and checks on sizes
+and available disk space, while retaining checksum, campaign and SQLite checks.
+At that time it accepted databases up to 4 GiB and archives up to 1 GiB without loading them
 whole into memory. Failed restoration preserves sanitized diagnostic metadata.
 No compute budget, schedule or solver default changed.
 

@@ -26,8 +26,8 @@ class RestoreAnnotationTests(unittest.TestCase):
             restore.RestoreError(
                 "database_size_limit",
                 "ignored reason",
-                database_bytes=5 * 1024**3,
-                limit_bytes=4 * 1024**3,
+                database_bytes=9 * 1024**3,
+                limit_bytes=8 * 1024**3,
             ),
             {"stage": "unpack", "artifact_id": 7, "workflow_run": 8},
         )
@@ -37,9 +37,9 @@ class RestoreAnnotationTests(unittest.TestCase):
         self.assertEqual(public["stage"], "unpack")
         self.assertEqual(public["artifact_id"], 7)
         self.assertEqual(public["workflow_run"], 8)
-        self.assertEqual(public["details"]["database_bytes"], 5 * 1024**3)
+        self.assertEqual(public["details"]["database_bytes"], 9 * 1024**3)
         self.assertEqual(public["limits"]["archive_bytes"], 1024**3)
-        self.assertEqual(public["limits"]["database_bytes"], 4 * 1024**3)
+        self.assertEqual(public["limits"]["database_bytes"], 8 * 1024**3)
 
     def test_http_error_only_exposes_numeric_status_not_url_or_message(self):
         error = urllib.error.HTTPError(

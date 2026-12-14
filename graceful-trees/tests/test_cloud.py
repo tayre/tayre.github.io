@@ -451,7 +451,7 @@ def test_file_backed_restore_streams_database_and_cleans_temporaries(tmp_path, m
     assert len(reads) > 2
     assert destination.read_bytes() == (tmp_path / "original.sqlite").read_bytes()
     assert list(destination.parent.iterdir()) == [destination]
-    assert restore.MAX_DATABASE_BYTES == 4 * 1024**3
+    assert restore.MAX_DATABASE_BYTES == 8 * 1024**3
     assert restore.MAX_ARCHIVE_BYTES == 1024**3
     assert restore.MAX_MEMORY_DOWNLOAD_BYTES == 256 * 1024**2
 
@@ -516,6 +516,53 @@ def test_insufficient_space_is_measured_before_database_extraction(
     assert failure.value.code == "insufficient_disk_space"
     assert failure.value.details["needed_bytes"] == 2 * size
     assert not list(tmp_path.glob(".checkpoint-restore-*"))
+
+
+@pytest.mark.parametrize("cap_offset", [-1, 0, 1])
+def test_database_cap_boundary_uses_small_real_checkpoint(tmp_path, monkeypatch, cap_offset):
+    data = archive_bytes(tmp_path)
+    original = (tmp_path / "original.sqlite").read_bytes()
+    monkeypatch.setattr(restore, "MAX_DATABASE_BYTES", len(original) + cap_offset)
+    destination = tmp_path / "restored.sqlite"
+    if cap_offset < 0:
+        with pytest.raises(restore.RestoreError) as failure:
+            restore.unpack_checkpoint(data, destination, "test")
+        assert failure.value.code == "database_size_limit"
+        assert failure.value.details == {
+            "database_bytes": len(original),
+            "limit_bytes": len(original) - 1,
+        }
+        assert not destination.exists()
+        assert not list(tmp_path.glob(".checkpoint-restore-*"))
+    else:
+        restore.unpack_checkpoint(data, destination, "test")
+        assert destination.read_bytes() == original
+
+
+@pytest.mark.parametrize("free_offset", [-1, 0])
+def test_disk_reserve_still_requires_two_copies_at_boundary(tmp_path, monkeypatch, free_offset):
+    data = archive_bytes(tmp_path)
+    original = (tmp_path / "original.sqlite").read_bytes()
+    size = len(original)
+    # Scale the doubled cap; raising it must not bypass the separate disk check.
+    monkeypatch.setattr(restore, "MAX_DATABASE_BYTES", 2 * size)
+    available = restore.DISK_RESERVE_BYTES + 2 * size + free_offset
+    monkeypatch.setattr(restore.shutil, "disk_usage", lambda _: SimpleNamespace(free=available))
+    destination = tmp_path / "restored.sqlite"
+    if free_offset < 0:
+        with pytest.raises(restore.RestoreError) as failure:
+            restore.unpack_checkpoint(data, destination, "test")
+        assert failure.value.code == "insufficient_disk_space"
+        assert failure.value.details == {
+            "available_bytes": available,
+            "needed_bytes": 2 * size,
+            "reserve_bytes": restore.DISK_RESERVE_BYTES,
+        }
+        assert not destination.exists()
+        assert not list(tmp_path.glob(".checkpoint-restore-*"))
+    else:
+        restore.unpack_checkpoint(data, destination, "test")
+        assert destination.read_bytes() == original
 
 
 @pytest.mark.parametrize("existing", ["file", "broken_symlink", "race"])
@@ -667,12 +714,12 @@ def test_cli_writes_machine_readable_failure_without_exception_secrets(
         monkeypatch.setenv(key, "do-not-expose-this-value")
 
     def fail(*args, diagnostics, **kwargs):
-        diagnostics.update(stage="unpack", artifact_id=7, database_bytes=5 * 1024**3)
+        diagnostics.update(stage="unpack", artifact_id=7, database_bytes=9 * 1024**3)
         if failure == "size":
             raise restore.RestoreError(
                 "database_size_limit",
                 "checkpoint database exceeds configured restore bound",
-                database_bytes=5 * 1024**3,
+                database_bytes=9 * 1024**3,
                 limit_bytes=restore.MAX_DATABASE_BYTES,
             )
         if failure == "http":
@@ -688,7 +735,7 @@ def test_cli_writes_machine_readable_failure_without_exception_secrets(
     saved = json.loads(raw)
     assert saved["status"] == "failed" and saved["restored"] is False
     assert saved["artifact_id"] == 7
-    assert saved["limits"]["database_bytes"] == 4 * 1024**3
+    assert saved["limits"]["database_bytes"] == 8 * 1024**3
     if failure == "http":
         assert saved["http_status"] == 401
     for output in (raw, capsys.readouterr().out):

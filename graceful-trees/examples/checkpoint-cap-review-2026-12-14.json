@@ -1,0 +1,42 @@
+{
+  "observed_at_utc": "2026-12-14T20:56:35.713773+00:00",
+  "run_id": 49390080532,
+  "url": "https://github.com/tayre/tayre.github.io/actions/runs/49390080532",
+  "check_id": 152011592812,
+  "diagnostic_commit": "0b0b82118eea3827e6e8266fe25b4ad9d8df6b79",
+  "diagnostic": {
+    "archive_bytes": 602369087,
+    "artifact_id": 16207095865,
+    "database_bytes": 4336599040,
+    "details": {
+      "database_bytes": 4336599040,
+      "limit_bytes": 4294967296
+    },
+    "error_code": "database_size_limit",
+    "error_type": "RestoreError",
+    "limits": {
+      "archive_bytes": 1073741824,
+      "database_bytes": 4294967296,
+      "disk_reserve_bytes": 268435456
+    },
+    "reason": "checkpoint database exceeds restore bound",
+    "stage": "unpack",
+    "workflow_run": 48133475862
+  },
+  "over_limit_bytes": 41631744,
+  "over_limit_percent": 0.9693145751953125,
+  "confirmed_scope": "Current post-diagnostic run rejects the Dec8 checkpoint database for exceeding4GiB. Older exit1-only failures lack their own detailed annotations; do not claim their exact errors were individually inspected.",
+  "free_space_evidence": "Not reached: database cap check precedes require_space(destination.parent,2*size); available disk remains unmeasured.",
+  "sources_sha256": {
+    "workflow-jobs-49390080532-poll4.json": "2438b9f85e71d1dbd1ca07d58d688fb9381758fa820ad03bffb81df81ab0c3f7",
+    "workflow-annotations-152011592812-poll4.json": "d825f94ef1d345d27b2ec62deb5efbdc0f764915f23ef000f72c93f6baebbf6c"
+  },
+  "database_cap_after_bytes": 8589934592,
+  "archive_cap_after_bytes": 1073741824,
+  "local_tests_passed": 79,
+  "boundary_fixtures": "Scaled small valid SQLite archives; no new multi-gigabyte fixture",
+  "full_checkpoint_independently_audited": false,
+  "hosted_recovery_verified": false,
+  "compute_budget_changed": false,
+  "solver_defaults_changed": false
+}
