@@ -1,0 +1,1071 @@
+{
+  "budget_seconds": 10.0,
+  "checks": [
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 6,
+      "matching_number": 5,
+      "maximum_edge": [
+        12,
+        13
+      ],
+      "n": 16,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 1,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 6,
+      "matching_number": 5,
+      "maximum_edge": [
+        12,
+        13
+      ],
+      "n": 16,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 1,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 10,
+      "matching_number": 5,
+      "maximum_edge": [
+        14,
+        15
+      ],
+      "n": 20,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 2,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 10,
+      "matching_number": 5,
+      "maximum_edge": [
+        14,
+        15
+      ],
+      "n": 20,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 2,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 14,
+      "matching_number": 5,
+      "maximum_edge": [
+        16,
+        17
+      ],
+      "n": 24,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 3,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 14,
+      "matching_number": 5,
+      "maximum_edge": [
+        16,
+        17
+      ],
+      "n": 24,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 3,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 18,
+      "matching_number": 5,
+      "maximum_edge": [
+        18,
+        19
+      ],
+      "n": 28,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 4,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 18,
+      "matching_number": 5,
+      "maximum_edge": [
+        18,
+        19
+      ],
+      "n": 28,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 4,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 22,
+      "matching_number": 5,
+      "maximum_edge": [
+        20,
+        21
+      ],
+      "n": 32,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 5,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 22,
+      "matching_number": 5,
+      "maximum_edge": [
+        20,
+        21
+      ],
+      "n": 32,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 5,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        20,
+        21
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 42,
+      "matching_number": 5,
+      "maximum_edge": [
+        30,
+        31
+      ],
+      "n": 52,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 10,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        20,
+        21
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 42,
+      "matching_number": 5,
+      "maximum_edge": [
+        30,
+        31
+      ],
+      "n": 52,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 10,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        200,
+        201
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 402,
+      "matching_number": 5,
+      "maximum_edge": [
+        210,
+        211
+      ],
+      "n": 412,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 100,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        200,
+        201
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 402,
+      "matching_number": 5,
+      "maximum_edge": [
+        210,
+        211
+      ],
+      "n": 412,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 100,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        2000,
+        2001
+      ],
+      "complemented": false,
+      "graceful": true,
+      "matching_deficiency": 4002,
+      "matching_number": 5,
+      "maximum_edge": [
+        2010,
+        2011
+      ],
+      "n": 4012,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 1000,
+      "pendant_maximum": true,
+      "tree_valid": true
+    },
+    {
+      "branch_leaf_counts": [
+        2,
+        3,
+        2000,
+        2001
+      ],
+      "complemented": true,
+      "graceful": true,
+      "matching_deficiency": 4002,
+      "matching_number": 5,
+      "maximum_edge": [
+        2010,
+        2011
+      ],
+      "n": 4012,
+      "non_caterpillar_lobster": true,
+      "parameter_l": 1000,
+      "pendant_maximum": true,
+      "tree_valid": true
+    }
+  ],
+  "claim": "For every integer l>=1, the tree with branch leaf counts (2,3;2l,2l+1) has a graceful labeling with a pendant maximum edge.",
+  "claim_id": "g1-l-ge1-pendant-maximum-known-consequence-v1",
+  "classification": "Consequence of established component transfers and star amalgamation; no novelty claim",
+  "elapsed_seconds": 0.02254341699881479,
+  "largest_order": 4012,
+  "lean_verified": false,
+  "novelty_claimed": false,
+  "parameters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    100,
+    1000
+  ],
+  "proof": "docs/mixed-core-pendant.md; written all-parameter proof, not finite extrapolation",
+  "python_version": "3.12.14",
+  "samples": [
+    {
+      "component_move": {
+        "from": 0,
+        "roots": [
+          1,
+          2
+        ],
+        "to": 11
+      },
+      "input": {
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            15
+          ]
+        ],
+        "n": 16
+      },
+      "labels": [
+        3,
+        4,
+        13,
+        12,
+        11,
+        7,
+        5,
+        8,
+        9,
+        6,
+        10,
+        14,
+        15,
+        0,
+        1,
+        2
+      ],
+      "matching": [
+        [
+          11,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "parameter_l": 1,
+      "roles": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 12,
+        "c": 11,
+        "d": 0
+      },
+      "source": {
+        "input": {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "n": 11
+        },
+        "labels": [
+          0,
+          1,
+          10,
+          9,
+          8,
+          4,
+          2,
+          5,
+          6,
+          3,
+          7
+        ]
+      },
+      "stage_verification": {
+        "added_vertex_checked": true,
+        "checked_stages": 4,
+        "component_move_checked": true,
+        "new_attachment_differences": [
+          10,
+          1
+        ],
+        "old_attachment_differences": [
+          1,
+          10
+        ],
+        "seed_checked": true,
+        "star_attachment_checked": true
+      },
+      "verification": {
+        "branch_leaf_counts": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "graceful": true,
+        "matching_deficiency": 6,
+        "matching_number": 5,
+        "maximum_edge": [
+          12,
+          13
+        ],
+        "n": 16,
+        "non_caterpillar_lobster": true,
+        "parameter_l": 1,
+        "pendant_maximum": true,
+        "tree_valid": true
+      },
+      "vertex_cover": [
+        11,
+        1,
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "component_move": {
+        "from": 0,
+        "roots": [
+          1,
+          2
+        ],
+        "to": 19
+      },
+      "input": {
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            20,
+            31
+          ]
+        ],
+        "n": 32
+      },
+      "labels": [
+        11,
+        12,
+        29,
+        28,
+        27,
+        19,
+        13,
+        20,
+        21,
+        14,
+        15,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        25,
+        26,
+        30,
+        31,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "matching": [
+        [
+          19,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "parameter_l": 5,
+      "roles": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 20,
+        "c": 19,
+        "d": 0
+      },
+      "source": {
+        "input": {
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              3,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              3,
+              17
+            ],
+            [
+              3,
+              18
+            ]
+          ],
+          "n": 19
+        },
+        "labels": [
+          0,
+          1,
+          18,
+          17,
+          16,
+          8,
+          2,
+          9,
+          10,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "stage_verification": {
+        "added_vertex_checked": true,
+        "checked_stages": 4,
+        "component_move_checked": true,
+        "new_attachment_differences": [
+          18,
+          1
+        ],
+        "old_attachment_differences": [
+          1,
+          18
+        ],
+        "seed_checked": true,
+        "star_attachment_checked": true
+      },
+      "verification": {
+        "branch_leaf_counts": [
+          2,
+          3,
+          10,
+          11
+        ],
+        "graceful": true,
+        "matching_deficiency": 22,
+        "matching_number": 5,
+        "maximum_edge": [
+          20,
+          21
+        ],
+        "n": 32,
+        "non_caterpillar_lobster": true,
+        "parameter_l": 5,
+        "pendant_maximum": true,
+        "tree_valid": true
+      },
+      "vertex_cover": [
+        19,
+        1,
+        2,
+        3,
+        20
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "seed": null,
+  "solver_used": false,
+  "source_sha256": "4ef4d0e19a7cbc43368398978f4901c8e8c99fa8f3f6cc31b1692540b4800b93",
+  "stages": [
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        10,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        10
+      ],
+      "parameter_l": 1,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        12,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        12
+      ],
+      "parameter_l": 2,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        14,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        14
+      ],
+      "parameter_l": 3,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        16,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        16
+      ],
+      "parameter_l": 4,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        18,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        18
+      ],
+      "parameter_l": 5,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        28,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        28
+      ],
+      "parameter_l": 10,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        208,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        208
+      ],
+      "parameter_l": 100,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    },
+    {
+      "added_vertex_checked": true,
+      "checked_stages": 4,
+      "component_move_checked": true,
+      "new_attachment_differences": [
+        2008,
+        1
+      ],
+      "old_attachment_differences": [
+        1,
+        2008
+      ],
+      "parameter_l": 1000,
+      "seed_checked": true,
+      "star_attachment_checked": true
+    }
+  ],
+  "universal_proof_machine_verified": false,
+  "verified_construction_stages": 32,
+  "verified_final_witnesses": 16
+}

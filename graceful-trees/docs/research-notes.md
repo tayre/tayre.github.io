@@ -151,7 +151,32 @@ This is a consequence of known methods and the existing construction, with no
 claim of novelty, Lean verification or external peer review. Its maximum edge
 is central, so the separate pendant-maximum question remains open here.
 
+## Pendant question resolved — 28 December
+
+The tree with branch leaf counts `(2,3;2l,2l+1)` admits a graceful labeling
+whose largest difference lies on a leaf edge, for **every integer `l>=1`**.
+The [proof, complete formula and checker](mixed-core-pendant.md) finish the
+investigation begun on 22 December. They remove this particular family from
+the unresolved placement targets.
+
+The construction starts with a known type of diameter-four labeling, moves
+two whole branches using the established component-transfer rule, then restores
+a star. The proof checks every label and difference by interval partitions.
+Finite controls independently check the actual graphs and all construction
+stages. This is a consequence of established methods, without a novelty claim,
+Lean formalization or external peer review. It does not resolve the broader
+lobster question or increase exhaustive coverage.
+
 ## Next question
+
+The [28 December continuity review](checkpoint-continuity.md) found that a
+published late-canceled run's checkpoint was excluded by the next restoration.
+The next dashboard publication was correctly rejected for incompatible history.
+The loader now requires candidate ancestry to preserve the published prefix and
+admits a late-canceled checkpoint only after confirming its successful research,
+audit and upload steps. Local regression tests cover this recovery path; hosted
+recovery is pending. Separate timeouts during cumulative auditing and checkpoint
+preservation still need attention.
 
 The [14 December checkpoint diagnosis](validation.md#checkpoint-database-cap--14-december-2026)
 found the retained database just beyond the loader's 4 GiB bound. The bound is
@@ -164,8 +189,9 @@ against the full artifact locally. The nightly budget remains 60 minutes.
 Check the next full nightly run and plan bounded archival storage before the
 cumulative ledger reaches its next storage limit.
 The broader pendant-maximum question still needs structural evidence beyond
-these central-maximum constructions. Keep known-class controls separate from
-inputs for which the proposed placement remains unsettled.
+the central-maximum constructions and the now resolved `G(1,l)` pendant family.
+Keep known-class controls separate from inputs for which the proposed placement
+remains unsettled.
 
 For future reviews, keep exact statements, proof status, verification scope
 and priority assessments separate. The [findings ledger](findings.md) records

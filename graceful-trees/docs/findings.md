@@ -3,6 +3,22 @@
 See the [research notes](research-notes.md) for the recent investigation history,
 reproduction links, literature limits and next question.
 
+## Mixed-core pendant maximum — recorded 28 December 2026
+
+**Status:** consequence of established constructions; no novelty claim.
+For every integer `l>=1`, the tree with branch leaf counts `(2,3;2l,2l+1)`
+has a graceful labeling with a leaf labeled zero adjacent to the maximum
+`4l+11`. This closes the specific pendant-edge question left by the earlier
+central-maximum construction. The general lobster question remains unresolved.
+
+The [explicit formula and written proof](mixed-core-pendant.md) use a
+diameter-four seed, a standard whole-component pair move and established star
+amalgamation. The independent verifier checks the actual family and every
+construction stage, including the `l=1` boundary and a 4,012-vertex control.
+The written interval argument proves the universal claim; finite checks validate
+its implementation. There is no Lean or external peer-review claim, no new
+exhaustive bound and no counterexample to the Graceful Tree Conjecture.
+
 ## Second mixed-core center construction — recorded 14 December 2026
 
 **Status:** proved consequence of the earlier construction and standard leaf-pair

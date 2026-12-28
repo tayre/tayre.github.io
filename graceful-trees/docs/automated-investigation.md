@@ -153,6 +153,12 @@ paper authors. Incomplete proofs remain explicitly incomplete.
   standard leaf-pair transfers. Do not repeat that question or present the
   established transfer method as new. The written proof and finite checks are
   not Lean verification, a pendant-maximum result, or a priority claim.
+  The [28 December pendant construction](mixed-core-pendant.md) now resolves
+  `G(1,l)` with counts `(2,3;2l,2l+1)` for every `l>=1`: a leaf at the last
+  support receives zero beside the maximum. This follows from the known
+  diameter-four seed/component move and star attachment, with a direct interval
+  proof. Do not repeat that target or classify it as a new theorem. The wider
+  non-caterpillar-lobster placement question remains separate.
 - Test whether matching-first search improves verified successes on the same
   frozen inputs, seeds and total budgets. Examine naturally sampled trees and
   constructed controls separately, retaining unsuccessful and slower results.

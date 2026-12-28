@@ -1,5 +1,33 @@
 # Initial validation record
 
+## Published-history continuity and pendant construction — 28 December 2026
+
+The [operational review](checkpoint-continuity.md) confirms that a canceled
+26 December run published successfully, then the 27 December publication was
+rejected for incompatible history. The loader previously excluded the canceled
+run's audited checkpoint. Restoration now checks published ancestry before
+installing a candidate and can recover the published checkpoint after rejecting
+a newer divergent one. The [public evidence](../examples/checkpoint-continuity-2026-12-28.json)
+records the observed run identities, annotations and precise audit limits.
+
+**227 relevant tests passed** under Python 3.12.14, covering checkpoint recovery,
+cloud invariants, publication gates/bundles, and the new and neighboring mixed-core
+construction checkers. Ruff lint and format checks passed on all changed Python
+files. Tests were run inside a 180-second parent limit; lint/format each had
+30 seconds. The repaired feed reader also matched the actual immutable Git API
+snapshot: 48 published runs with the expected hash. This validates the local
+repair. Hosted recovery remains pending; the full GitHub artifacts were not
+independently downloaded or re-audited.
+
+The [pendant construction](mixed-core-pendant.md) was reproduced with a
+10-second cooperative bound inside a 20-second parent limit: 16 final/complement
+witnesses and 32 construction stages passed, including a 4,012-vertex tree.
+Independent NetworkX checks of the two saved examples confirmed treehood,
+diameter five, exact vertex/edge permutations, matching number five and a zero
+leaf adjacent to the maximum label. The written proof, rather than these finite
+checks, establishes the all-parameter statement. No novelty or Lean verification
+is claimed. Cloud budgets, schedule and nightly solver defaults are unchanged.
+
 ## Checkpoint database cap — 14 December 2026
 
 The [diagnostic run](https://github.com/tayre/tayre.github.io/actions/runs/49390080532)

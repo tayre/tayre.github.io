@@ -90,6 +90,13 @@ token or authenticated API call. GitHub's CDN can delay a new snapshot briefly.
 
 ## Retention and limits
 
+The [28 December continuity repair](checkpoint-continuity.md) anchors nightly
+checkpoint restoration to the already published run history. A late-canceled
+run may have published successfully; its audited checkpoint must not be skipped
+merely because the workflow's overall conclusion is canceled. A newer incompatible
+checkpoint is rejected before installation. This ancestry check supplements the
+full audit and the publisher's exact history comparison; it does not replace them.
+
 Public summary history is retained in Git beyond the **14-day** workflow artifact
 retention. The summary is not a replacement for the cumulative SQLite ledger and
 saved labeling witnesses. Archive full artifacts for long-term reproducibility;

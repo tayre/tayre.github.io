@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "claim_id": "published-cancelled-run-checkpoint-continuity-20261226-v1",
+  "review_date": "2026-12-28",
+  "classification": "Confirmed operational publication failure and locally validated repair; hosted recovery pending",
+  "source_revision_with_defect": "4095cee50f89f03ec581457554019e0fe1c44099",
+  "feed": {
+    "run_id": "2026-12-26T132719.895001_0000-15371af7",
+    "workflow_run_id": 51953931594,
+    "sha256": "4b87a7a77ca9e8c710dde4c3aab48a75ce543a4479ee8fd9ba45db01a1f39cd7",
+    "raw_equals_contents": true,
+    "validated_by": "site/data.mjs validateFeed",
+    "cloud_audit_reported_passed": true
+  },
+  "published_cancelled_run": {
+    "run_id": 51953931594,
+    "audit_checkpoint_compact_full_publication_reported_success": true,
+    "checkpoint_artifact_id": 17917059346,
+    "artifacts": [
+      {
+        "id": 17917905232,
+        "name": "graceful-publication-51953931594-1",
+        "size_in_bytes": 2197038,
+        "expired": false,
+        "created_at": "2026-12-26T14:35:02Z"
+      },
+      {
+        "id": 17917143949,
+        "name": "graceful-results-51953931594-1",
+        "size_in_bytes": 1333387227,
+        "expired": false,
+        "created_at": "2026-12-26T14:40:16Z"
+      },
+      {
+        "id": 17917059346,
+        "name": "graceful-checkpoint-nightly-v1",
+        "size_in_bytes": 876074150,
+        "expired": false,
+        "created_at": "2026-12-26T14:35:00Z"
+      }
+    ],
+    "interpretation": "Dec7 late-timeout publication recovery operated as intended on public evidence. The existing success-only checkpoint selector is inconsistent with publishing this run."
+  },
+  "subsequent_dashboard_failure": {
+    "claim_id": "published-cancelled-run-checkpoint-continuity-20261226-v1",
+    "run_id": 52116311939,
+    "overall_conclusion": "success",
+    "dashboard_conclusion": "failure",
+    "annotation": "Public dashboard update failed (ValueError: public history would be reset or rewritten; preserve the previous feed).",
+    "jobs": [
+      {
+        "id": 161150616937,
+        "name": "research",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-27T13:34:05Z",
+        "completed_at": "2026-12-27T14:29:18Z",
+        "phases": [
+          {
+            "name": "Restore cumulative checkpoint",
+            "conclusion": "success",
+            "started_at": "2026-12-27T13:35:31Z",
+            "completed_at": "2026-12-27T13:36:28Z",
+            "seconds": 57.0
+          },
+          {
+            "name": "Run bounded research",
+            "conclusion": "success",
+            "started_at": "2026-12-27T13:36:28Z",
+            "completed_at": "2026-12-27T14:14:58Z",
+            "seconds": 2310.0
+          },
+          {
+            "name": "Independently audit results",
+            "conclusion": "success",
+            "started_at": "2026-12-27T14:14:58Z",
+            "completed_at": "2026-12-27T14:23:07Z",
+            "seconds": 489.0
+          },
+          {
+            "name": "Preserve cumulative checkpoint",
+            "conclusion": "success",
+            "started_at": "2026-12-27T14:23:07Z",
+            "completed_at": "2026-12-27T14:25:20Z",
+            "seconds": 133.0
+          },
+          {
+            "name": "Package audited public metadata",
+            "conclusion": "success",
+            "started_at": "2026-12-27T14:25:20Z",
+            "completed_at": "2026-12-27T14:25:20Z",
+            "seconds": 0.0
+          },
+          {
+            "name": "Preserve compact publication metadata",
+            "conclusion": "success",
+            "started_at": "2026-12-27T14:25:20Z",
+            "completed_at": "2026-12-27T14:25:22Z",
+            "seconds": 2.0
+          },
+          {
+            "name": "Preserve reports and evidence, including failed runs",
+            "conclusion": "success",
+            "started_at": "2026-12-27T14:25:22Z",
+            "completed_at": "2026-12-27T14:29:15Z",
+            "seconds": 233.0
+          }
+        ]
+      },
+      {
+        "id": 161171811372,
+        "name": "Review notable findings",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-27T14:29:20Z",
+        "completed_at": "2026-12-27T14:29:26Z",
+        "phases": []
+      },
+      {
+        "id": 161171811416,
+        "name": "Publish public progress",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-27T14:29:20Z",
+        "completed_at": "2026-12-27T14:29:28Z",
+        "phases": [
+          {
+            "name": "Publish audited statistics to the data branch",
+            "conclusion": "failure",
+            "started_at": "2026-12-27T14:29:24Z",
+            "completed_at": "2026-12-27T14:29:26Z",
+            "seconds": 2.0
+          }
+        ]
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 17981740064,
+        "name": "graceful-checkpoint-nightly-v1",
+        "size_in_bytes": 876004173,
+        "expired": false,
+        "created_at": "2026-12-27T14:25:20Z"
+      },
+      {
+        "id": 17981590523,
+        "name": "graceful-publication-52116311939-1",
+        "size_in_bytes": 2196395,
+        "expired": false,
+        "created_at": "2026-12-27T14:25:22Z"
+      },
+      {
+        "id": 17981318426,
+        "name": "graceful-results-52116311939-1",
+        "size_in_bytes": 1333114290,
+        "expired": false,
+        "created_at": "2026-12-27T14:29:14Z"
+      }
+    ],
+    "source_revision": "4095cee50f89f03ec581457554019e0fe1c44099",
+    "code_defect": "restore_checkpoint.restore excludes runs whose conclusion is not success. The published Dec26 run is cancelled, so the existing code cannot select its retained audited checkpoint.",
+    "actual_restore_source_independently_observed": false,
+    "limits": "Public annotations confirm a history-prefix mismatch; the exact restored DB and incoming candidate feed were not accessible. No mathematical witness contradiction, corruption, or archive loss is established.",
+    "repair_requirement": "Anchor restore to the published campaign history. Merely accepting cancelled runs is insufficient after a newer successful divergent checkpoint exists. Validate candidate history extends the published prefix; if unavailable or incompatible, restore the published checkpoint or fail closed, retaining checksum/campaign/SQLite checks. Require completed successful audit and checkpoint steps before admitting a cancelled run."
+  },
+  "artifact_access": {
+    "artifact_id": 17917143949,
+    "method": "HEAD",
+    "url": "https://api.github.com/repos/tayre/tayre.github.io/actions/artifacts/17917143949/zip",
+    "http_status": 401,
+    "authorization": "Official unauthenticated public API; no new credentials",
+    "contents_downloaded": false
+  },
+  "storage": {
+    "published_checkpoint_compressed_bytes": 876074150,
+    "latest_successful_checkpoint_compressed_bytes": 876004173,
+    "archive_limit_bytes": 1073741824,
+    "published_checkpoint_fraction_of_archive_bound": 0.8159076329320669,
+    "actual_database_bytes": null,
+    "note": "Compressed sizes do not establish expanded database size. No limit increase recommended without measurements."
+  },
+  "repair": {
+    "comparison": "Ordered run IDs, started_at and stop_reason must match the published prefix before atomic checkpoint installation; not a fresh witness or count audit",
+    "fallback": "After incompatible newer ancestry, use the exact published workflow checkpoint and verify it; otherwise fail closed",
+    "non_success_run_requirement": "Completed attempt with successful research, audit and checkpoint preservation steps",
+    "source_sha256": "dac0723b723c3aec638fe0e7e8e20464b275a7812fe8f864fe7e523f7c8dc019",
+    "regression_tests_sha256": "ef07e2d4dcf7d7ab1852cbc41667d287b217f14829cf54966749c0086d631464",
+    "local_checks": [
+      {
+        "name": "tests",
+        "returncode": 0,
+        "timeout_seconds": 180,
+        "stdout": "........................................................................ [ 31%]\n........................................................................ [ 63%]\n........................................................................ [ 95%]\n...........                                                              [100%]\n227 passed in 0.76s\n"
+      },
+      {
+        "name": "lint",
+        "returncode": 0,
+        "timeout_seconds": 30,
+        "stdout": "All checks passed!\n"
+      },
+      {
+        "name": "format",
+        "returncode": 0,
+        "timeout_seconds": 30,
+        "stdout": "4 files already formatted\n"
+      }
+    ],
+    "hosted_recovery_verified": false,
+    "actual_public_git_api_checked": {
+      "workflow_run": 51953931594,
+      "history_rows": 48,
+      "feed_sha256": "4b87a7a77ca9e8c710dde4c3aab48a75ce543a4479ee8fd9ba45db01a1f39cd7"
+    },
+    "independent_code_review": "No blocking defect;31 continuity tests independently rerun; no artifact download"
+  },
+  "independent_artifact_audit_performed": false,
+  "cloud_budgets_or_solver_defaults_changed": false,
+  "remaining_issue": "Cumulative audit and checkpoint-upload timeouts before usable checkpoint preservation require separate bounded archival work."
+}
